@@ -11,6 +11,6 @@ A click from an ad is a small promise: a picture, a headline and an offer. The l
 - Check whether the main call to action matches the action the ad implies.
 - Change one element at a time and keep notes factual.
 
-For the fuller explanation of message match between a Facebook ad and its landing page, read [coherence between Facebook ad and landing page](https://clickbanger.com/blog/coherence-pub-facebook-landing-page) on ClickBanger.
+For the fuller explanation of message match between a Facebook ad and its landing page, read <a href="https://clickbanger.com/blog/coherence-pub-facebook-landing-page">coherence between Facebook ad and landing page</a> on ClickBanger.
 
 Free editorial worksheet by ClickBanger. Blank fields only; share or print with attribution.
